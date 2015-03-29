@@ -4,4 +4,4 @@ This is a personal project to create a universal flight test database.
 
 Initial implementation is using Django.
 
-[[Desired future capabilities|future-capes]]
+[Desired future capabilities](https://github.com/cooknl/FlightTestDatabase/wiki/Desired-Future-Capabilities)
